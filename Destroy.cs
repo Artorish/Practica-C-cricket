@@ -6,7 +6,7 @@ public class Destroy : MonoBehaviour
     void Start()
     {
         Destroy(gameObject, 2f);
-        print("Se destruye el objeto!");
+        Debug.Log("Se destruye el objeto!");
     }
 
     // Update is called once per frame
